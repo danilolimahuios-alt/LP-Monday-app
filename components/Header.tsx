@@ -37,12 +37,12 @@ interface HeaderProps {
 }
 
 const productFeatures = [
-  { name: 'Boards & Kanban', icon: BarChart3, description: 'Visualização flexível de projetos' },
-  { name: 'Calendário', icon: Calendar, description: 'Planejamento temporal' },
-  { name: 'Chat & Colaboração', icon: MessageSquare, description: 'Comunicação em tempo real' },
-  { name: 'Analytics', icon: BarChart3, description: 'Relatórios avançados' },
-  { name: 'Automação', icon: Bot, description: 'Workflows inteligentes' },
-  { name: 'Gestão de Equipes', icon: Users, description: 'Controle total de permissões' },
+  { name: 'Gerador de Propostas', icon: BarChart3, description: 'Crie propostas em minutos' },
+  { name: 'Pacotes de Serviços', icon: Calendar, description: 'Web design, social e branding' },
+  { name: 'Chat com Cliente', icon: MessageSquare, description: 'Ajustes rápidos no briefing' },
+  { name: 'Aprovação & Assinatura', icon: BarChart3, description: 'Feche projetos sem fricção' },
+  { name: 'Automação de Follow-up', icon: Bot, description: 'Lembretes e próximos passos' },
+  { name: 'Gestão de Clientes', icon: Users, description: 'Pipeline e histórico completo' },
 ];
 
 export function Header({ 

@@ -37,17 +37,17 @@ export function HeroSection({ onEmailSubmit }: HeroSectionProps) {
   const features = [
     {
       icon: Users,
-      title: "Colaboração em tempo real",
+      title: "Briefings guiados",
       color: "var(--monday-blue)",
     },
     {
       icon: Zap,
-      title: "Automações inteligentes",
+      title: "Propostas em 1 clique",
       color: "var(--monday-yellow)",
     },
     {
       icon: Target,
-      title: "Gestão visual de projetos",
+      title: "Pacotes por serviço",
       color: "var(--monday-purple)",
     },
   ];
@@ -81,9 +81,9 @@ export function HeroSection({ onEmailSubmit }: HeroSectionProps) {
               transition={{ delay: 0.3, duration: 0.6 }}
               className="text-5xl sm:text-6xl lg:text-7xl font-bold text-foreground mb-8 leading-[1.1]"
             >
-              Uma plataforma de trabalho para{" "}
+              Propostas profissionais para{" "}
               <span className="text-gradient-primary">
-                qualquer equipe
+                freelancers criativos
               </span>
             </motion.h1>
 
@@ -94,7 +94,7 @@ export function HeroSection({ onEmailSubmit }: HeroSectionProps) {
               transition={{ delay: 0.4, duration: 0.6 }}
               className="text-xl text-muted-foreground mb-12 leading-relaxed max-w-2xl"
             >
-              Gerencie projetos, automatize fluxos de trabalho e colabore com sua equipe de forma visual e intuitiva. Tudo em um só lugar.
+              Monte propostas sob medida para web design, social media e branding em minutos. Padronize seu valor, ganhe tempo e feche mais projetos.
             </motion.p>
 
             {/* Email Form */}
@@ -184,7 +184,7 @@ export function HeroSection({ onEmailSubmit }: HeroSectionProps) {
                 className="bg-card rounded-3xl shadow-soft-lg border border-border p-8 mb-4"
               >
                 <div className="flex items-center justify-between mb-6">
-                  <h3 className="text-xl font-bold text-card-foreground">Projeto Marketing</h3>
+                  <h3 className="text-xl font-bold text-card-foreground">Proposta Branding</h3>
                   <div className="flex space-x-2">
                     <div className="w-3 h-3 rounded-full bg-[var(--monday-green)]"></div>
                     <div className="w-3 h-3 rounded-full bg-[var(--monday-yellow)]"></div>
@@ -195,9 +195,9 @@ export function HeroSection({ onEmailSubmit }: HeroSectionProps) {
                 {/* Task List */}
                 <div className="space-y-4">
                   {[
-                    { task: "Criar landing page", status: "done", color: "var(--monday-green)" },
-                    { task: "Design do aplicativo", status: "working", color: "var(--monday-blue)" },
-                    { task: "Campanha de lançamento", status: "stuck", color: "var(--monday-orange)" },
+                    { task: "Briefing do cliente", status: "done", color: "var(--monday-green)" },
+                    { task: "Escopo de identidade", status: "working", color: "var(--monday-blue)" },
+                    { task: "Pacote social media", status: "stuck", color: "var(--monday-orange)" },
                   ].map((item, index) => (
                     <motion.div
                       key={item.task}

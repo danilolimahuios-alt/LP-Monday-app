@@ -2,45 +2,43 @@
 
 import { motion } from "motion/react";
 import { 
-  UserPlus, 
-  FolderPlus, 
-  Users, 
+  FileText, 
+  Sparkles,
+  Send,
   TrendingUp,
   ArrowRight,
-  Sparkles,
-  Zap,
-  Target
+  Zap
 } from "lucide-react";
 
 const steps = [
   {
     number: "01",
-    title: "Convide sua equipe",
-    description: "Adicione membros, defina permissões e organize seu workspace em minutos. Integração simples com seu sistema atual.",
-    icon: UserPlus,
+    title: "Capture o briefing",
+    description: "Colete objetivos, referências e orçamento do cliente com um formulário simples e já pronto para freelancers.",
+    icon: FileText,
     color: "var(--monday-blue)",
     gradient: "from-[var(--monday-blue)]/10 to-[var(--monday-purple)]/5"
   },
   {
     number: "02", 
-    title: "Crie projetos",
-    description: "Use templates prontos ou crie do zero. Configure workflows, automações e personalize visualizações para sua equipe.",
-    icon: FolderPlus,
+    title: "Monte a proposta",
+    description: "Combine pacotes de web design, social media e branding com preços, prazos e entregáveis claros.",
+    icon: Sparkles,
     color: "var(--monday-green)",
     gradient: "from-[var(--monday-green)]/10 to-[var(--monday-blue)]/5"
   },
   {
     number: "03",
-    title: "Colabore em tempo real", 
-    description: "Chat integrado, comentários, notificações inteligentes e sincronização automática mantêm todos alinhados.",
-    icon: Users,
+    title: "Envie e acompanhe", 
+    description: "Compartilhe a proposta, acompanhe visualizações e responda ajustes com histórico centralizado.",
+    icon: Send,
     color: "var(--monday-purple)",
     gradient: "from-[var(--monday-purple)]/10 to-[var(--monday-pink)]/5"
   },
   {
     number: "04",
-    title: "Analise e melhore",
-    description: "Dashboards automáticos, relatórios personalizados e insights de produtividade para decisões baseadas em dados.",
+    title: "Feche e comece",
+    description: "Aprovação, assinatura digital e checklist de kickoff para iniciar o projeto sem fricção.",
     icon: TrendingUp,
     color: "var(--monday-orange)",
     gradient: "from-[var(--monday-orange)]/10 to-[var(--monday-yellow)]/5"
@@ -72,12 +70,12 @@ export function HowItWorks() {
           <h2 className="text-4xl lg:text-5xl font-bold text-foreground mb-6">
             <span className="text-gradient-primary">4 passos simples</span>
             <br />
-            para transformar seu workflow
+            para fechar o próximo cliente
           </h2>
           
           <p className="text-xl text-muted-foreground max-w-3xl mx-auto leading-relaxed">
-            Do setup inicial aos insights avançados, nossa plataforma foi desenhada 
-            para ser intuitiva e poderosa ao mesmo tempo.
+            Do briefing à assinatura, todo o fluxo de proposta foi desenhado 
+            para freelancers criativos ganharem velocidade e confiança.
           </p>
         </motion.div>
 
@@ -162,7 +160,7 @@ export function HowItWorks() {
             </div>
             <div className="text-left">
               <h4 className="font-semibold text-foreground">Pronto para começar?</h4>
-              <p className="text-sm text-muted-foreground">Configure seu workspace em menos de 5 minutos</p>
+              <p className="text-sm text-muted-foreground">Envie sua primeira proposta hoje mesmo</p>
             </div>
             <ArrowRight className="w-5 h-5 text-muted-foreground" />
           </div>

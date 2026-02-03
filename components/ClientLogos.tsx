@@ -22,7 +22,7 @@ export function ClientLogos() {
         className="max-w-7xl mx-auto text-center"
       >
         <p className="text-sm font-medium text-muted-foreground mb-12">
-          Empresas que confiam em nossa plataforma
+          Estúdios e freelancers que confiam em nossa plataforma
         </p>
         
         <div className="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-6 gap-12 items-center justify-items-center mb-16">
