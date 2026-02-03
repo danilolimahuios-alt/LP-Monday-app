@@ -2,80 +2,78 @@
 
 import { motion } from "motion/react";
 import { 
-  Folder,
   BarChart3,
-  Calendar,
   MessageSquare,
-  Zap,
-  Users,
-  Settings,
-  Target,
-  PieChart,
-  GitBranch,
-  Clock,
-  Shield,
+  FileText,
+  Layers,
+  DollarSign,
+  BadgeCheck,
+  Repeat,
+  CreditCard,
+  Plug,
+  Palette,
   ArrowRight,
   Sparkles
 } from "lucide-react";
 
 const mainFeatures = [
   {
-    title: "Boards & Kanban",
-    description: "Visualize projetos em boards customizáveis com drag & drop intuitivo. Colunas flexíveis, filtros avançados e múltiplas visualizações.",
-    icon: Folder,
+    title: "Gerador de propostas",
+    description: "Crie propostas consistentes em minutos com templates, campos dinâmicos e blocos reutilizáveis.",
+    icon: FileText,
     color: "var(--monday-blue)",
     gradient: "from-[var(--monday-blue)] to-[var(--monday-purple)]",
-    features: ["Drag & Drop", "Filtros Avançados", "Templates", "Automações"]
+    features: ["Templates prontos", "Campos dinâmicos", "PDF & link", "Versionamento"]
   },
   {
-    title: "Gantt & Timeline", 
-    description: "Planejamento temporal completo com dependências, marcos e análise de caminho crítico. Ideal para projetos complexos.",
-    icon: BarChart3,
+    title: "Pacotes de serviços", 
+    description: "Combine escopos de web design, social media e branding com entregáveis claros e comparativos.",
+    icon: Layers,
     color: "var(--monday-green)",
     gradient: "from-[var(--monday-green)] to-[var(--monday-blue)]",
-    features: ["Dependências", "Marcos", "Caminho Crítico", "Baseline"]
+    features: ["Planos comparativos", "Add-ons", "Escopo claro", "Prazos"]
   },
   {
-    title: "Calendário Inteligente",
-    description: "Sincronize prazos, reuniões e eventos. Integração com Google Calendar, Outlook e visualização de carga de trabalho.",
-    icon: Calendar,
+    title: "Precificação inteligente",
+    description: "Monte preços por hora ou pacote com margem sugerida e atualização automática de impostos.",
+    icon: DollarSign,
     color: "var(--monday-purple)",
     gradient: "from-[var(--monday-purple)] to-[var(--monday-pink)]",
-    features: ["Sync Google/Outlook", "Carga de Trabalho", "Lembretes", "Fuso Horário"]
+    features: ["Margem sugerida", "Moedas", "Parcelamento", "Descontos"]
   },
   {
-    title: "Chat & Colaboração",
-    description: "Comunicação contextual por projeto. Mensagens, menções, arquivos compartilhados e videochamadas integradas.",
-    icon: MessageSquare,
+    title: "Aprovação & assinatura",
+    description: "Colete aceite do cliente com assinatura digital e aceite de termos em um único fluxo.",
+    icon: BadgeCheck,
     color: "var(--monday-orange)",
     gradient: "from-[var(--monday-orange)] to-[var(--monday-yellow)]",
-    features: ["Chat Contextual", "Menções", "Arquivos", "Videochamadas"]
+    features: ["Assinatura digital", "Termos legais", "Checklist", "Histórico"]
   },
   {
-    title: "Analytics Avançado",
-    description: "Dashboards em tempo real com KPIs personalizados. Relatórios automáticos e insights de produtividade da equipe.",
-    icon: PieChart,
+    title: "Portal do cliente",
+    description: "Centralize mensagens, arquivos e revisões com um espaço exclusivo para cada cliente.",
+    icon: MessageSquare,
     color: "var(--monday-blue)",
     gradient: "from-[var(--monday-blue)] to-[var(--monday-green)]",
-    features: ["KPIs Personalizados", "Relatórios Auto", "Insights IA", "Exportação"]
+    features: ["Chat centralizado", "Uploads", "Revisões", "Notificações"]
   },
   {
-    title: "Automação Inteligente",
-    description: "Workflows automatizados que eliminam tarefas repetitivas. Triggers personalizados e integrações com 100+ apps.",
-    icon: Zap,
+    title: "Pipeline de clientes",
+    description: "Acompanhe cada negociação, lembre follow-ups e tenha visão completa do funil de vendas.",
+    icon: BarChart3,
     color: "var(--monday-yellow)",
     gradient: "from-[var(--monday-yellow)] to-[var(--monday-orange)]",
-    features: ["100+ Integrações", "Triggers Custom", "Webhooks", "API Aberta"]
+    features: ["Etapas custom", "Follow-up automático", "Notas", "Relatórios"]
   }
 ];
 
 const additionalFeatures = [
-  { name: "Gestão de Equipes", icon: Users },
-  { name: "Controle de Tempo", icon: Clock },  
-  { name: "Segurança Avançada", icon: Shield },
-  { name: "Workflows Custom", icon: GitBranch },
-  { name: "Metas & OKRs", icon: Target },
-  { name: "Configurações", icon: Settings }
+  { name: "Briefing guiado", icon: FileText },
+  { name: "Biblioteca de portfólio", icon: Layers },  
+  { name: "Controle de revisões", icon: Repeat },
+  { name: "Pagamentos integrados", icon: CreditCard },
+  { name: "Integrações", icon: Plug },
+  { name: "Brand kit do cliente", icon: Palette }
 ];
 
 export function Features() {
@@ -107,8 +105,8 @@ export function Features() {
           </h2>
           
           <p className="text-xl text-muted-foreground max-w-3xl mx-auto leading-relaxed">
-            Ferramentas poderosas que se adaptam ao seu workflow. 
-            Desde planejamento até entrega, tudo integrado e sincronizado.
+            Ferramentas pensadas para quem vende criatividade. 
+            Desde o briefing até a assinatura, tudo organizado e pronto para vender.
           </p>
         </motion.div>
 

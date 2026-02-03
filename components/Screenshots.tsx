@@ -8,11 +8,11 @@ import {
   Play, 
   Pause,
   BarChart3,
-  Calendar,
   MessageSquare,
-  Folder,
-  Users,
-  Settings,
+  FileText,
+  Layers,
+  BadgeCheck,
+  Palette,
   Maximize2,
   Eye
 } from "lucide-react";
@@ -22,57 +22,57 @@ import { Badge } from "./ui/badge";
 const screenshots = [
   {
     id: 1,
-    title: "Dashboard Principal",
-    description: "Visão geral completa dos seus projetos com KPIs em tempo real e resumo de atividades.",
+    title: "Painel de propostas",
+    description: "Acompanhe cada proposta enviada, status de leitura e próximos passos do cliente.",
     image: "https://images.unsplash.com/photo-1551288049-bebda4e38f71?w=1200&h=800&fit=crop",
     category: "Dashboard",
     icon: BarChart3,
-    features: ["KPIs em tempo real", "Gráficos interativos", "Filtros avançados", "Export automático"]
+    features: ["Status por cliente", "Alertas de follow-up", "Filtros avançados", "Insights rápidos"]
   },
   {
     id: 2,
-    title: "Boards & Kanban",
-    description: "Interface drag & drop intuitiva com colunas customizáveis e automações inteligentes.",
+    title: "Editor de proposta",
+    description: "Monte seções, entregáveis e cronogramas com blocos prontos e branding consistente.",
     image: "https://images.unsplash.com/photo-1460925895917-afdab827c52f?w=1200&h=800&fit=crop",
-    category: "Boards",
-    icon: Folder,
-    features: ["Drag & Drop", "Colunas flexíveis", "Templates", "Automações"]
+    category: "Propostas",
+    icon: FileText,
+    features: ["Blocos prontos", "Campos dinâmicos", "PDF e link", "Versionamento"]
   },
   {
     id: 3,
-    title: "Calendário & Timeline",
-    description: "Planejamento temporal com Gantt, dependências e sincronização com calendários externos.",
+    title: "Pacotes de serviços",
+    description: "Compare planos de web design, social media e branding com clareza de escopo e preço.",
     image: "https://images.unsplash.com/photo-1611224923853-80b023f02d71?w=1200&h=800&fit=crop",
-    category: "Calendário",
-    icon: Calendar,
-    features: ["Gantt Chart", "Dependências", "Sync Google/Outlook", "Marcos visuais"]
+    category: "Pacotes",
+    icon: Layers,
+    features: ["Planos comparativos", "Add-ons", "Prazos", "Entrega detalhada"]
   },
   {
     id: 4,
-    title: "Chat & Colaboração",
-    description: "Comunicação contextual por projeto com menções, arquivos e videochamadas integradas.",
+    title: "Aprovação e assinatura",
+    description: "Coleta de aceite com assinatura digital, termos e confirmação de orçamento.",
     image: "https://images.unsplash.com/photo-1553877522-43269d4ea984?w=1200&h=800&fit=crop",
-    category: "Chat",
-    icon: MessageSquare,
-    features: ["Chat contextual", "Menções @", "Arquivos integrados", "Video calls"]
+    category: "Aprovação",
+    icon: BadgeCheck,
+    features: ["Assinatura digital", "Checklist", "Termos legais", "Status em tempo real"]
   },
   {
     id: 5,
-    title: "Analytics Avançado",
-    description: "Relatórios personalizados com insights de IA e métricas de produtividade da equipe.",
+    title: "Portal do cliente",
+    description: "Converse, envie arquivos e receba feedbacks em um espaço dedicado para cada cliente.",
     image: "https://images.unsplash.com/photo-1590402494682-cd3fb53b1f70?w=1200&h=800&fit=crop",
-    category: "Analytics",
-    icon: BarChart3,
-    features: ["Insights IA", "Métricas custom", "Relatórios auto", "Benchmarks"]
+    category: "Cliente",
+    icon: MessageSquare,
+    features: ["Mensagens", "Uploads", "Revisões", "Notificações"]
   },
   {
     id: 6,
-    title: "Gestão de Equipes",
-    description: "Controle de permissões, carga de trabalho e performance individual de cada membro.",
+    title: "Brand kit aplicado",
+    description: "Use cores, tipografia e assinatura visual do cliente em toda proposta.",
     image: "https://images.unsplash.com/photo-1522071820081-009f0129c71c?w=1200&h=800&fit=crop",
-    category: "Equipes",
-    icon: Users,
-    features: ["Permissões", "Carga trabalho", "Performance", "Time tracking"]
+    category: "Branding",
+    icon: Palette,
+    features: ["Cores oficiais", "Tipografia", "Assets", "Export consistente"]
   }
 ];
 
@@ -139,12 +139,12 @@ export function Screenshots() {
           <h2 className="text-4xl lg:text-5xl font-bold text-foreground mb-6">
             Interface intuitiva,
             <br />
-            <span className="text-gradient-primary">resultados poderosos</span>
+            <span className="text-gradient-primary">propostas que vendem</span>
           </h2>
           
           <p className="text-xl text-muted-foreground max-w-3xl mx-auto leading-relaxed">
-            Explore as telas reais do sistema e veja como cada funcionalidade 
-            foi pensada para maximizar a produtividade da sua equipe.
+            Veja como cada tela ajuda você a organizar escopo, preço e apresentação 
+            para fechar projetos criativos com mais segurança.
           </p>
         </motion.div>
 
